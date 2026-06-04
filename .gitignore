@@ -1,0 +1,8 @@
+.env
+.env.*
+# Python environment
+.venv/
+# Node modules
+apps/web/node_modules/
+# Next.js build output
+apps/web/.next/

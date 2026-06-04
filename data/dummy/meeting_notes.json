@@ -1,0 +1,10 @@
+[
+  {
+    "meeting_id": "mtg-001",
+    "date": "2026-06-04",
+    "title": "Sprint Planning: AI Coordination Copilot",
+    "participants": ["alice@example.com", "bob@example.com", "carol@example.com"],
+    "notes": "Review launch checklist, assign owners, confirm deadlines. Action: finalize requirements by Friday. Decision: use Gemini for intelligence extraction. Blocker: dependency on UX design handoff by next Tuesday.",
+    "source": "zoom"
+  }
+]

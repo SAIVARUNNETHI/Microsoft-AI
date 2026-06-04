@@ -1,0 +1,37 @@
+{
+  "projects": [
+    {
+      "id": "proj-001",
+      "name": "AI Team Coordination Copilot",
+      "status": "In Progress",
+      "health": "At Risk",
+      "deadline": "2026-09-30"
+    }
+  ],
+  "meetings": [
+    {
+      "meeting_id": "mtg-001",
+      "date": "2026-06-04",
+      "title": "Sprint Planning: AI Coordination Copilot"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-001",
+      "title": "Finalize requirements",
+      "owner": "alice@example.com",
+      "deadline": "2026-06-07",
+      "status": "Open"
+    }
+  ],
+  "blockers": [
+    {
+      "id": "blk-001",
+      "title": "UX design handoff delayed",
+      "impact": "High",
+      "owner": "carol@example.com",
+      "eta": "2026-06-11"
+    }
+  ],
+  "reports": []
+}

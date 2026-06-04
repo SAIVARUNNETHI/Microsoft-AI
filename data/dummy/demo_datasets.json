@@ -1,0 +1,349 @@
+{
+  "healthy_project": {
+    "id": "proj-healthy",
+    "name": "Healthy Project - On Track",
+    "status": "In Progress",
+    "projects": [
+      {
+        "id": "proj-001",
+        "name": "Frontend Dashboard",
+        "status": "In Progress",
+        "progress": 75
+      },
+      {
+        "id": "proj-002",
+        "name": "Backend API",
+        "status": "In Progress",
+        "progress": 80
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-001",
+        "title": "Design dashboard layout",
+        "owner": "alice@example.com",
+        "deadline": "2026-06-10",
+        "status": "Completed",
+        "priority": "high"
+      },
+      {
+        "id": "task-002",
+        "title": "Implement authentication",
+        "owner": "bob@example.com",
+        "deadline": "2026-06-12",
+        "status": "In Progress",
+        "priority": "high"
+      },
+      {
+        "id": "task-003",
+        "title": "Create API endpoints",
+        "owner": "carol@example.com",
+        "deadline": "2026-06-15",
+        "status": "In Progress",
+        "priority": "high"
+      },
+      {
+        "id": "task-004",
+        "title": "Write unit tests",
+        "owner": "dave@example.com",
+        "deadline": "2026-06-20",
+        "status": "Not Started",
+        "priority": "medium"
+      }
+    ],
+    "blockers": [],
+    "decisions": [
+      "Use Next.js for frontend",
+      "Use FastAPI for backend",
+      "Use PostgreSQL for database"
+    ]
+  },
+  "blocked_project": {
+    "id": "proj-blocked",
+    "name": "Blocked Project - Waiting on Dependencies",
+    "status": "Blocked",
+    "projects": [
+      {
+        "id": "proj-001",
+        "name": "Mobile App",
+        "status": "Blocked",
+        "progress": 30
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-001",
+        "title": "Setup development environment",
+        "owner": "alice@example.com",
+        "deadline": "2026-06-05",
+        "status": "Completed",
+        "priority": "high"
+      },
+      {
+        "id": "task-002",
+        "title": "Backend API integration",
+        "owner": "bob@example.com",
+        "deadline": "2026-06-08",
+        "status": "Blocked",
+        "priority": "high",
+        "blockedBy": "task-003"
+      },
+      {
+        "id": "task-003",
+        "title": "Design API schema",
+        "owner": "carol@example.com",
+        "deadline": "2026-06-07",
+        "status": "Delayed",
+        "priority": "high"
+      },
+      {
+        "id": "task-004",
+        "title": "Frontend development",
+        "owner": null,
+        "deadline": null,
+        "status": "Not Started",
+        "priority": "high"
+      }
+    ],
+    "blockers": [
+      {
+        "id": "blk-001",
+        "title": "Backend API schema design delayed",
+        "impact": "high",
+        "owner": "carol@example.com",
+        "eta": "2026-06-10",
+        "affectedTasks": ["task-002"]
+      },
+      {
+        "id": "blk-002",
+        "title": "Missing frontend owner assignment",
+        "impact": "medium",
+        "owner": null,
+        "eta": null,
+        "affectedTasks": ["task-004"]
+      }
+    ],
+    "decisions": [
+      "Mobile-first approach"
+    ]
+  },
+  "high_risk_project": {
+    "id": "proj-risk",
+    "name": "High Risk Project - Multiple Issues",
+    "status": "At Risk",
+    "projects": [
+      {
+        "id": "proj-001",
+        "name": "Platform Migration",
+        "status": "At Risk",
+        "progress": 45
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-001",
+        "title": "Data migration planning",
+        "owner": "alice@example.com",
+        "deadline": "2026-06-05",
+        "status": "Delayed",
+        "priority": "critical"
+      },
+      {
+        "id": "task-002",
+        "title": "Legacy system audit",
+        "owner": null,
+        "deadline": "2026-06-06",
+        "status": "Not Started",
+        "priority": "critical"
+      },
+      {
+        "id": "task-003",
+        "title": "New platform setup",
+        "owner": "bob@example.com",
+        "deadline": "2026-06-10",
+        "status": "In Progress",
+        "priority": "critical"
+      },
+      {
+        "id": "task-004",
+        "title": "Testing and validation",
+        "owner": "carol@example.com",
+        "deadline": "2026-06-15",
+        "status": "Not Started",
+        "priority": "high"
+      },
+      {
+        "id": "task-005",
+        "title": "Documentation",
+        "owner": null,
+        "deadline": null,
+        "status": "Not Started",
+        "priority": "medium"
+      }
+    ],
+    "blockers": [
+      {
+        "id": "blk-001",
+        "title": "Delayed data migration planning",
+        "impact": "critical",
+        "owner": "alice@example.com",
+        "eta": "2026-06-08",
+        "affectedTasks": ["task-003", "task-004"]
+      },
+      {
+        "id": "blk-002",
+        "title": "Uncertainty on platform capabilities",
+        "impact": "high",
+        "owner": "bob@example.com",
+        "eta": "2026-06-11",
+        "affectedTasks": []
+      }
+    ],
+    "decisions": [
+      "Migrate to cloud-based platform",
+      "Parallel run for 2 weeks"
+    ]
+  },
+  "missing_owners_project": {
+    "id": "proj-owners",
+    "name": "Missing Owners Project - Coordination Issue",
+    "status": "Planning",
+    "projects": [
+      {
+        "id": "proj-001",
+        "name": "AI Integration",
+        "status": "Planning",
+        "progress": 5
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-001",
+        "title": "Requirements gathering",
+        "owner": "alice@example.com",
+        "deadline": "2026-06-08",
+        "status": "Not Started",
+        "priority": "high"
+      },
+      {
+        "id": "task-002",
+        "title": "AI model selection",
+        "owner": null,
+        "deadline": "2026-06-12",
+        "status": "Not Started",
+        "priority": "high"
+      },
+      {
+        "id": "task-003",
+        "title": "Integration architecture design",
+        "owner": null,
+        "deadline": null,
+        "status": "Not Started",
+        "priority": "high"
+      },
+      {
+        "id": "task-004",
+        "title": "Backend integration",
+        "owner": null,
+        "deadline": null,
+        "status": "Not Started",
+        "priority": "medium"
+      },
+      {
+        "id": "task-005",
+        "title": "Testing framework",
+        "owner": "bob@example.com",
+        "deadline": "2026-06-20",
+        "status": "Not Started",
+        "priority": "medium"
+      }
+    ],
+    "blockers": [
+      {
+        "id": "blk-001",
+        "title": "Multiple tasks without owners",
+        "impact": "high",
+        "owner": null,
+        "eta": "2026-06-07",
+        "affectedTasks": ["task-002", "task-003", "task-004"]
+      }
+    ],
+    "decisions": [
+      "Use open-source AI models",
+      "Cloud deployment"
+    ]
+  },
+  "dependency_failure_project": {
+    "id": "proj-deps",
+    "name": "Dependency Failure Project - Chain Blocked",
+    "status": "Critical",
+    "projects": [
+      {
+        "id": "proj-001",
+        "name": "Product Launch",
+        "status": "Critical",
+        "progress": 20
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-001",
+        "title": "Database schema design",
+        "owner": "alice@example.com",
+        "deadline": "2026-06-04",
+        "status": "Delayed",
+        "priority": "critical"
+      },
+      {
+        "id": "task-002",
+        "title": "Backend development",
+        "owner": "bob@example.com",
+        "deadline": "2026-06-08",
+        "status": "Blocked",
+        "priority": "critical",
+        "dependsOn": ["task-001"]
+      },
+      {
+        "id": "task-003",
+        "title": "Frontend development",
+        "owner": "carol@example.com",
+        "deadline": "2026-06-10",
+        "status": "Blocked",
+        "priority": "critical",
+        "dependsOn": ["task-002"]
+      },
+      {
+        "id": "task-004",
+        "title": "Integration testing",
+        "owner": "dave@example.com",
+        "deadline": "2026-06-12",
+        "status": "Blocked",
+        "priority": "critical",
+        "dependsOn": ["task-002", "task-003"]
+      },
+      {
+        "id": "task-005",
+        "title": "Launch preparation",
+        "owner": "eve@example.com",
+        "deadline": "2026-06-15",
+        "status": "Blocked",
+        "priority": "critical",
+        "dependsOn": ["task-004"]
+      }
+    ],
+    "blockers": [
+      {
+        "id": "blk-001",
+        "title": "Database schema design delayed - blocking all downstream work",
+        "impact": "critical",
+        "owner": "alice@example.com",
+        "eta": "2026-06-06",
+        "affectedTasks": ["task-002", "task-003", "task-004", "task-005"]
+      }
+    ],
+    "decisions": [
+      "Fast-track launch",
+      "Agile sprints"
+    ]
+  }
+}
